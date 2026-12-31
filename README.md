@@ -1,6 +1,6 @@
 # ElectroPulse — E-Catalog Elektronik
 
-Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA) · [Portofolio](https://porto.laluarif.site/)
 
 Website katalog elektronik statis dengan enam menu: Beranda, Katalog, Brand & Mitra, Spesifikasi, Bundling, dan Pencarian. Dibuat dengan HTML, CSS, dan JavaScript tanpa proses build.
 
